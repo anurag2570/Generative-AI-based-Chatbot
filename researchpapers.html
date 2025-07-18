@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="https://college4u.in/wp-content/uploads/2018/03/abes.png" type="image/x-icon">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Research Papers | ABES College</title>
+    <style>
+        /* (Same styles as before...) */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            margin: 10px 0;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        .login-btn, .logout-btn {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            background-color: #003366;
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .logout-btn:hover, .login-btn:hover {
+            background-color: #0056b3;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            font-size: 28px;
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        .papers {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .paper {
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .paper:hover {
+            transform: translateY(-5px);
+        }
+
+        .paper h3 {
+            font-size: 22px;
+            color: #0056b3;
+        }
+
+        .paper a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #003366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .paper a:hover {
+            background-color: #0056b3;
+        }
+
+        .upload-section {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Research Papers</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Academic Resources</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="login.html" class="login-btn" id="loginBtn">Admin Login</a>
+            <a href="#" class="logout-btn" id="logoutBtn" style="display:none;">Logout</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Papers List Section (shown always) -->
+        <div class="section">
+            <h2>Uploaded Research Papers</h2>
+            <div class="papers" id="papersContainer">
+                <!-- Placeholder papers -->
+                <div class="paper">
+                    <h3>Generative AI based Chatbot</h3>
+                    <a href="https://drive.google.com/file/d/1kPyzgy2cFpxO12pVoOhDdJem_0ChlKaz/view?usp=drive_link" target="_blank">Download</a>
+                </div>
+                <div class="paper">
+                    <h3>Generative AI based Chatbot 2</h3>
+                    <a href="https://drive.google.com/file/d/1Y80e0btXBFG1gn-8Tfe168nXpXJXNtQ6/view?usp=drive_link" target="_blank">Download</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Upload Section (only visible when logged in) -->
+        <div class="upload-section" id="uploadSection" style="display:none;">
+            <h2>Upload Your Research Paper</h2>
+            <form action="/upload" method="POST" enctype="multipart/form-data" id="uploadForm">
+                <input type="text" name="title" placeholder="Paper Title" required />
+                <input type="file" name="paper" accept=".pdf" required />
+                <button type="submit">Upload Paper</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const papersContainer = document.getElementById('papersContainer');
+            const uploadSection = document.getElementById('uploadSection');
+            const loginBtn = document.getElementById('loginBtn');
+            const logoutBtn = document.getElementById('logoutBtn');
+
+            const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
+
+            // Show/hide elements based on login state
+            if (isLoggedIn) {
+                uploadSection.style.display = 'block';
+                logoutBtn.style.display = 'inline-block';
+                loginBtn.style.display = 'none';
+            } else {
+                uploadSection.style.display = 'none';
+                logoutBtn.style.display = 'none';
+                loginBtn.style.display = 'inline-block';
+            }
+
+            // Fetch uploaded papers dynamically
+            fetch('/papers')
+                .then(res => res.json())
+                .then(data => {
+                    papersContainer.innerHTML = ''; // clear placeholders
+                    data.forEach(paper => {
+                        const paperDiv = document.createElement('div');
+                        paperDiv.className = 'paper';
+                        paperDiv.innerHTML = `
+                            <h3>${paper.title}</h3>
+                            <a href="${paper.file_path}" download>Download</a>
+                        `;
+                        papersContainer.appendChild(paperDiv);
+                    });
+                })
+                .catch(err => {
+                    console.error('Error fetching papers:', err);
+                });
+
+            // Upload form handling (only if logged in)
+            const uploadForm = document.getElementById('uploadForm');
+            if (isLoggedIn && uploadForm) {
+                uploadForm.addEventListener('submit', e => {
+                    e.preventDefault();
+                    const formData = new FormData(uploadForm);
+
+                    fetch('/upload', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(res => res.json())
+                    .then(newPaper => {
+                        const paperDiv = document.createElement('div');
+                        paperDiv.className = 'paper';
+                        paperDiv.innerHTML = `
+                            <h3>${newPaper.title}</h3>
+                            <a href="${newPaper.file_path}" download>Download</a>
+                        `;
+                        papersContainer.appendChild(paperDiv);
+                        uploadForm.reset();
+                    })
+                    .catch(err => console.error('Error uploading paper:', err));
+                });
+            }
+
+            // Logout button action
+            logoutBtn.addEventListener('click', e => {
+                e.preventDefault();
+                localStorage.removeItem('isLoggedIn');
+                window.location.reload();
+            });
+        });
+    </script>
+    <script src="Script2.js" defer></script>
+
+</body>
+</html>

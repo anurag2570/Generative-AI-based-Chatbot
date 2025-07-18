@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="https://college4u.in/wp-content/uploads/2018/03/abes.png" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syllabus and Curriculum | ABES College</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .year {
+            margin: 20px 0;
+        }
+
+        .year h2 {
+            font-size: 28px;
+            color: #003366;
+            cursor: pointer;
+            padding: 10px;
+            background-color: #e6f2ff;
+            border: 1px solid #003366;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .year h2:hover {
+            background-color: #cce0ff;
+        }
+
+        .semester {
+            margin-left: 20px;
+            display: none;
+        }
+
+        .semester h3 {
+            font-size: 24px;
+            color: #0056b3;
+            cursor: pointer;
+            padding: 8px;
+            background-color: #f0f8ff;
+            border: 1px solid #0056b3;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+
+        .semester h3:hover {
+            background-color: #d9ebff;
+        }
+
+        .subjects {
+            margin-left: 40px;
+        }
+
+        .subjects ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .subjects li {
+            margin-bottom: 10px;
+        }
+
+        .subjects a {
+            color: #003366;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .subjects a:hover {
+            text-decoration: underline;
+        }
+
+        .subjects a::before {
+            content: '\1F4D6';
+            font-size: 18px;
+        }
+
+        .year.collapsible .semester {
+            display: block;
+        }
+
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const years = document.querySelectorAll('.year h2');
+
+            years.forEach(year => {
+                year.addEventListener('click', () => {
+                    const parent = year.parentElement;
+                    parent.classList.toggle('collapsible');
+                });
+            });
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Syllabus and Curriculum</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Academic Resources</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <div class="year">
+            <h2>First Year</h2>
+            <div class="semester">
+                <h3>Semester 1</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="https://drive.google.com/file/d/1h6AK-A8x6k5qLEDk5sdL8YaKGaGnlKkf/view?usp=drive_link" target="_blank">Engineering Physics</a></li>
+                        <li><a href="https://drive.google.com/file/d/1ecak5IHg_pdvgbBt3NyMsXn7SsEiIhRQ/view?usp=drive_link" target="_blank">Engineering Mathematics-I</a></li>
+                        <li><a href="https://drive.google.com/file/d/1HHMbbGTwwZCX_uR3TGt34pNvNlZDGLwY/view?usp=drive_link" target="_blank">Basic Electrical Engineering</a></li>
+                        <li><a href="https://drive.google.com/file/d/11itkHp41fhyhLyuyrJPEIGGOFipcmyax/view?usp=drive_link" target="_blank">Programming for Problem Solving</a></li>
+                        <li><a href="https://drive.google.com/file/d/11itkHp41fhyhLyuyrJPEIGGOFipcmyax/view?usp=drive_link" target="_blank">AI For Engineering</a></li>
+                        <li><a href="https://drive.google.com/file/d/1rVkH8GUOaxz3vAvDnBDYXNk2wisBO6QS/view?usp=drive_link" target="_blank">Soft Skill I</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="semester">
+                <h3>Semester 2</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="https://drive.google.com/file/d/1tjhFVhUziwB7kX9Glp3FBS52zvgdz8ad/view?usp=drive_link" target="_blank">Engineering Chemistry</a></li>
+                        <li><a href="https://drive.google.com/file/d/1CCw4MOQ_nu1ulYfFsbUlnfI1pJfD7eJn/view?usp=drive_link" target="_blank">Engineering Mathematics-II</a></li>
+                        <li><a href="https://drive.google.com/file/d/1MTk0TFbAHZ1sCyLqL4J4nkEu6H8BbaGT/view?usp=drive_link" target="_blank">Emerging Domain in Electronics Engineering</a></li>
+                        <li><a href="https://drive.google.com/file/d/1LwiH4efbzWOPNAvrQ2YxgKuQLryr4tKq/view?usp=drive_link" target="_blank">Fundamentals of Mechanical Engineering & Mechatronics</a></li>
+                        <li><a href="https://drive.google.com/file/d/1LwiH4efbzWOPNAvrQ2YxgKuQLryr4tKq/view?usp=drive_link" target="_blank">Emerging Technology for Engineering</a></li>
+                        <li><a href="https://drive.google.com/file/d/1Y6z7SQZIhIEz3p_sLeJptqOtGHnIo2yW/view?usp=drive_link" target="_blank">Soft Skill II</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="year">
+            <h2>Second Year</h2>
+            <div class="semester">
+                <h3>Semester 3</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="#" download>Maths IV</a></li>
+                        <li><a href="#" download>Technical Communication</a></li>
+                        <li><a href="https://drive.google.com/file/d/1rb75TZYUS5oG-BA4DRvQS7mYmaWFwXj9/view?usp=drive_link" target="_blank">Data Structure</a></li>
+                        <li><a href="https://drive.google.com/file/d/1V4tp1OmRVj1_PeHabfy8HwTRhYTalorK/view?usp=drive_link" target="_blank">Computer Organization and Architecture</a></li>
+                        <li><a href="https://drive.google.com/file/d/1KdxRumHIfLLtiPSPV1aWv1LV9hlnAHwG/view?usp=drive_link" target="_blank">Discrete Structures & Theory of Logic</a></li>
+                        <li><a href="#" download>Python Programming</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="semester">
+                <h3>Semester 4</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="#" download>Digital Electronics</a></li>
+                        <li><a href="#" download>Universal Human Values</a></li>
+                        <li><a href="https://drive.google.com/file/d/1rb75TZYUS5oG-BA4DRvQS7mYmaWFwXj9/view?usp=drive_link" target="_blank">Operating Systems</a></li>
+                        <li><a href="https://drive.google.com/file/d/1jlNOpyz369pHgI7o-KX9M6JczrEnnIxy/view?usp=drive_link" target="_blank">Theory of Automata and Formal Languages</a></li>
+                        <li><a href="#" download>Microprocessor</a></li>
+                        <li><a href="#" download>Computer System Security</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="year">
+            <h2>Third Year</h2>
+            <div class="semester">
+                <h3>Semester 5</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="https://drive.google.com/file/d/1GCRzuCjvxbW4wO_zKONCVmLMVm82tE7M/view?usp=drive_link" target="_blank">Database Management System</a></li>
+                        <li><a href="https://drive.google.com/file/d/1of61tSqFLihoqxMzW7ljLa4Eia3xxzaO/view?usp=drive_link" target="_blank">Compiler Design</a></li>
+                        <li><a href="https://drive.google.com/file/d/1Sf6R3fgff1KvIAKQGysv5eb_utv0WDZY/view?usp=drive_link" target="_blank">Design and Analysis of Algorithm</a></li>
+                        <li><a href="https://drive.google.com/file/d/16zBaQ93mfOy1u1mA6bYWutRwzl71DDFj/view?usp=drive_link" target="_blank">Object Oriented System Design</a></li>
+                        <li><a href="https://drive.google.com/file/d/1sXk6vjf9pU6bSKM28W70XJ3ahJNz7UZ8/view?usp=drive_link" target="_blank">Application of Soft Computing</a></li>
+                        <li><a href="#" download>INDIAN TRADITION, CULTURE AND SOCIETY</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="semester">
+                <h3>Semester 6</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="https://drive.google.com/file/d/1bl1a4SRkAHY5OSUo3sF4zwNUE27aUzlN/view?usp=drive_link" target="_blank">Software Engineering</a></li>
+                        <li><a href="https://drive.google.com/file/d/1Y2n66dKQltearLJEUe2vaQnfrF-Kettw/view?usp=drive_link" target="_blank">Web Technology</a></li>
+                        <li><a href="https://drive.google.com/file/d/1NuBJOWlBTHVJdgatwAxtap4hzhiCwRGX/view?usp=drive_link" target="_blank">Computer Networks</a></li>
+                        <li><a href="#" download>Big Data</a></li>
+                        <li><a href="#" download>SOFTWARE PROJECT MANAGEMENT</a></li>
+                        <li><a href="#" download>CONSTITUTION OF INDIA, LAW AND ENGINEERING</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="year">
+            <h2>Fourth Year</h2>
+            <div class="semester">
+                <h3>Semester 7</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="https://drive.google.com/file/d/1rUSO3K8eBF3Snc5jZV4AVtgRCSL-7SyV/view?usp=drive_link" target="_blank">Artificial Intelligence</a></li>
+                        <li><a href="https://drive.google.com/file/d/1rJqEaNcR-rpwAob-_mdLN9Z701nHTGJc/view?usp=drive_link" target="_blank">Cloud Computing</a></li>
+                        <li><a href="https://drive.google.com/file/d/1XVp-PdjmG_NSYDc82-AMCRgzj7yiTYl-/view?usp=drive_link" target="_blank">Project Management & Entrepreneurship</a></li>
+                        <li><a href="https://drive.google.com/file/d/19yCvmOlz4wOcHdnJ34Z9mBmndy93LW-z/view?usp=drive_link" target="_blank">Renewable Energy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="semester">
+                <h3>Semester 8</h3>
+                <div class="subjects">
+                    <ul>
+                        <li><a href="https://drive.google.com/file/d/16_Jh2c3GHLGvgQLfSbnl9o4CdmliJiav/view?usp=drive_link" target="_blank">Data Warehousing and Data Mining</a></li>
+                        <li><a href="https://drive.google.com/file/d/1yaFXeb_HYszf93JwDHJr4HC3an16wjyT/view?usp=drive_link" target="_blank">Natural Language Processing</a></li>
+                        <li><a href="https://drive.google.com/file/d/1Qm19Rs1MYxx_KtNHt3d1iy-IeBjrZRnO/view?usp=drive_link" target="_blank">Rural Development</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="https://college4u.in/wp-content/uploads/2018/03/abes.png" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Resources | ABES College</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .resources-section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .resources-section h2 {
+            font-size: 36px;
+            color: #003366;
+        }
+
+        .resource-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .resource-card {
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 30%;
+            margin: 20px;
+            border-radius: 10px;
+            padding: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .resource-card h3 {
+            font-size: 24px;
+            color: #003366;
+        }
+
+        .resource-card p {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .resource-card a {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #003366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .resource-card a:hover {
+            background-color: #0056b3;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .search-section {
+            margin: 30px 0;
+            text-align: center;
+        }
+
+        .search-section input[type="text"] {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            width: 50%;
+            border: 1px solid #ddd;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABES College - Academic Resources</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Academic Resources</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Resources Section -->
+    <div class="resources-section">
+        <h2>Academic Resources</h2>
+
+        <!-- Search Bar -->
+        <div class="search-section">
+            <input type="text" id="search" placeholder="Search resources..." onkeyup="filterResources()">
+        </div>
+
+        <!-- Resource Cards -->
+        <div class="resource-cards">
+            <!-- Resource 1 -->
+            <div class="resource-card">
+                <h3>Syllabus and Curriculum</h3>
+                <p>Access the complete syllabus and curriculum for all departments and courses.</p>
+                <a href="SelectYear.html">Select Year</a>
+
+            </div>
+
+            <!-- Resource 2 -->
+            <div class="resource-card">
+                <h3>Lecture Notes</h3>
+                <p>Download lecture notes for various subjects from different semesters.</p>
+                <a href="lecturenotes.html">Download Notes</a>
+            </div>
+
+            <!-- Resource 3 -->
+            <div class="resource-card">
+                <h3>Academic Guidelines</h3>
+                <p>Review the academic policies, grading guidelines, and other important documents.</p>
+                <a href="academicguidelines.html">Download Guidelines</a>
+            </div>
+
+            <!-- Resource 4 -->
+            <div class="resource-card">
+                <h3>Research Papers</h3>
+                <p>Browse and download recent research papers published by faculty and students.</p>
+                <a href="researchpapers.html">Download Papers</a>
+            </div>
+
+            <!-- Resource 5 -->
+            <div class="resource-card">
+                <h3>ABES Tour</h3>
+                <p>Take a virtual Tour of Whole Campus</p>
+                <a href="https://tour.abes.ac.in/" target="_blank">Access Virtual Campus Tour</a>
+            </div>
+
+            <!-- Resource 6 -->
+            <div class="resource-card">
+                <h3>Extra Accademic Resource</h3>
+                <p>Extra Accademic Resource, coding and more.</p>
+                <a href="extraacdemictopics.html">Access Content</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Function to filter resources
+        function filterResources() {
+            const searchValue = document.getElementById('search').value.toLowerCase();
+            const resources = document.querySelectorAll('.resource-card');
+
+            resources.forEach(function(resource) {
+                const title = resource.querySelector('h3').textContent.toLowerCase();
+                const description = resource.querySelector('p').textContent.toLowerCase();
+
+                if (title.includes(searchValue) || description.includes(searchValue)) {
+                    resource.style.display = 'block';
+                } else {
+                    resource.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+#chatbot {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  text-align: center;
+}
+
+h2 {
+  color: #003366;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+#chat-container {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: 400px;
+
+  margin-bottom: 20px;
+}
+
+#chatbox {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.user-message {
+  text-align: right;
+  background-color: #e1f5fe;
+  color: #00796b;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+  max-width: 70%;
+  margin-left: auto;
+}
+
+.chatbot-response {
+  text-align: left;
+  background-color: #f1f8e9;
+  color: #388e3c;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 5px 0;
+  max-width: 70%;
+  margin-right: auto;
+}
+
+/* Input Section */
+#user-input {
+  padding: 10px;
+  width: 70%;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #003366;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:focus {
+  outline: none;
+}
+
+pre {
+  overflow-x: auto;
+  padding-top: 20px;
+  text-wrap: wrap;
+  text-align: left;
+  font-size: large;
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="https://college4u.in/wp-content/uploads/2018/03/abes.png" type="image/x-icon">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | ABES College</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+      }
+
+      header {
+        background-color: #003366;
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+      }
+
+      nav ul {
+        list-style: none;
+        padding: 0;
+      }
+
+      nav ul li {
+        display: inline;
+        margin: 0 15px;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 18px;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: url("college-banner.jpg") no-repeat center center;
+        background-size: cover;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: rgb(52, 2, 117);
+        text-align: center;
+        font-size: 36px;
+        font-weight: bold;
+      }
+
+      .hero h1 {
+        margin-bottom: 20px;
+      }
+
+      .cta-button {
+        padding: 10px 20px;
+        background-color: #fbfcfd;
+        color: white;
+        font-size: 20px;
+        border-radius: 5px;
+        text-decoration: none;
+      }
+
+      .cta-button:hover {
+        background-color: #0056b3;
+      }
+
+      /* About Section */
+      .about {
+        padding: 50px 20px;
+        text-align: center;
+        background-color: #ffffff;
+      }
+
+      .about h2 {
+        font-size: 36px;
+        color: #003366;
+      }
+
+      .about p {
+        font-size: 18px;
+        color: #555;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+
+      /* Quick Links Section */
+      .quick-links {
+        display: flex;
+        justify-content: center;
+        padding: 50px 20px;
+        background-color: #f4f4f4;
+      }
+
+      .quick-link-card {
+        background-color: #ffffff;
+        width: 250px;
+        height: 250px;
+        margin: 0 15px;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        padding: 30px 20px;
+        transition: transform 0.3s ease;
+      }
+      .academic-resources {
+        background-image: url("https://abes.ac.in/assets/Life@ABESEC/Our%20Facilities/Library.jpg");
+        background-size: cover;
+      }
+      .upcoming-events {
+        background-image: url("https://abes.ac.in/assets/Life@ABESEC/Our%20Facilities/Clubs.JPG");
+        background-size: cover;
+      }
+
+      .contact-us {
+        background-image: url("https://th.bing.com/th/id/OIP.Hbyin6Z6FiFeNkxzOj1yTwHaFj?rs=1&pid=ImgDetMain");
+        background-size: cover;
+      }
+
+      .quick-link-card:hover {
+        transform: translateY(-10px);
+      }
+
+      .quick-link-card h3 {
+        font-size: 24px;
+        color: #fdfeff;
+      }
+
+      .quick-link-card a {
+        display: inline-block;
+        padding: 10px 20px;
+        background-color: #003366;
+        color: white;
+        font-size: 18px;
+        border-radius: 5px;
+        margin-top: 15px;
+        text-decoration: none;
+      }
+
+      .quick-link-card a:hover {
+        background-color: #0056b3;
+      }
+
+      /* Upcoming Events */
+      .events-preview {
+        padding: 50px 20px;
+        background-color: #ffffff;
+        text-align: center;
+      }
+
+      .events-preview h2 {
+        font-size: 36px;
+        color: #003366;
+      }
+
+      .event-cards {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }
+
+      .event-card {
+        background-color: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        width: 250px;
+        margin: 20px;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .event-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+      }
+
+      .event-card h3 {
+        font-size: 22px;
+        padding: 10px;
+        color: #003366;
+      }
+
+      .event-card p {
+        padding: 10px;
+        font-size: 16px;
+        color: #555;
+      }
+
+      .event-card a {
+        display: inline-block;
+        padding: 10px;
+        background-color: #003366;
+        color: white;
+        text-decoration: none;
+        margin-bottom: 15px;
+        border-radius: 5px;
+      }
+
+      .event-card a:hover {
+        background-color: #0056b3;
+      }
+
+      /* Chatbot Section */
+      .chatbot-section {
+        padding: 50px 20px;
+        text-align: center;
+        background-color: #f4f4f4;
+      }
+
+      .chatbot-section h2 {
+        font-size: 36px;
+        color: #003366;
+      }
+
+      .chatbot-button {
+        padding: 15px 30px;
+        background-color: #003366;
+        color: white;
+        font-size: 20px;
+        border-radius: 5px;
+        text-decoration: none;
+      }
+
+      .chatbot-button:hover {
+        background-color: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <h1>ABES College</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="chatbot.html">Chatbot</a></li>
+          <li><a href="resources.html">Academic Resources</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <div class="hero">
+      <h1 class="hero-title">Welcome to ABES College</h1>
+    </div>
+
+    <style>
+      /* Hero Section */
+      .hero {
+        background: url("https://images.shiksha.com/mediadata/images/1494566683phpZgcM81.jpeg")
+          no-repeat center center;
+        background-size: cover;
+        height: 400px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+        font-size: 36px;
+        font-weight: bold;
+      }
+
+      .hero-title {
+        margin-bottom: 20px;
+        color: rgb(250, 249, 252); /* Red text color */
+      }
+
+      .cta-button {
+        padding: 10px 20px;
+        background-color: #003366;
+        color: white;
+        font-size: 20px;
+        border-radius: 5px;
+        text-decoration: none;
+      }
+
+      .cta-button:hover {
+        background-color: #0056b3;
+      }
+    </style>
+
+    <!-- About Section -->
+    <div class="about">
+      <h2>About ABES College</h2>
+      <p>
+        ABES College is committed to providing excellent academic programs and
+        creating an innovative learning environment. Our students are equipped
+        with the knowledge and skills needed to excel in their careers and make
+        a positive impact on society. Join us and become part of a legacy of
+        excellence!
+      </p>
+    </div>
+
+    <!-- Quick Links Section -->
+    <div class="quick-links">
+      <div class="quick-link-card academic-resources">
+        <h3>Academic Resources</h3>
+        <a href="resources.html">Explore</a>
+      </div>
+      <div class="quick-link-card upcoming-events">
+        <h3>Upcoming Events</h3>
+        <a href="events.html">View Events</a>
+      </div>
+      <div class="quick-link-card contact-us">
+        <h3>Contact Us</h3>
+        <a href="contact.html">Get in Touch</a>
+      </div>
+    </div>
+
+    <!-- Upcoming Events -->
+    <div class="events-preview">
+      <h2>Upcoming Events</h2>
+      <div class="event-cards">
+        <!-- Event 1 -->
+        <div class="event-card">
+          <img src="https://th.bing.com/th/id/OIP.setcQlaeizy_0bUHqR0ovAHaE8?rs=1&pid=ImgDetMain" alt="Event 1" />
+          <h3>Annual Tech Symposium</h3>
+          <p>
+            Join us for the Annual Tech Symposium, featuring speakers from top
+            tech companies.
+          </p>
+          <a href="events.html">View Details</a>
+        </div>
+
+        <!-- Event 2 -->
+        <div class="event-card">
+          <img
+            src="https://th.bing.com/th/id/OIP.-hBgIBcopr5Y361-vNBLOAHaEK?rs=1&pid=ImgDetMain"
+            alt="Event 2"
+          />
+          <h3>Cultural Festival</h3>
+          <p>
+            Experience the rich cultural heritage at ABES College with
+            performances from students.
+          </p>
+          <a href="events.html">View Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chatbot Section -->
+    <div class="chatbot-section">
+      <h2>Have Questions? Talk to Our Chatbot!</h2>
+      <a href="chatbot.html" class="chatbot-button">Start Chatting</a>
+    </div>
+  </body>
+</html>

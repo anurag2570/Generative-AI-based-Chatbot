@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="https://college4u.in/wp-content/uploads/2018/03/abes.png" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | ABES College</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+        header .logo img {
+            width: 150px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        /* Banner */
+        .event-banner {
+            background: url('event-banner.jpg') no-repeat center center;
+            background-size: cover;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* Event Section */
+        .events-section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .events-section h2 {
+            font-size: 36px;
+            color: #003366;
+        }
+
+        .event-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .event-card {
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 30%;
+            margin: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .event-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .event-card h3 {
+            font-size: 24px;
+            padding: 10px;
+            color: #003366;
+        }
+
+        .event-card p {
+            padding: 0 15px;
+            font-size: 16px;
+            color: #555;
+        }
+
+        .event-card a {
+            display: inline-block;
+            padding: 10px;
+            background-color: #003366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+
+        .event-card a:hover {
+            background-color: #0056b3;
+        }
+
+        .event-filter {
+            margin: 30px 0;
+        }
+
+        .event-filter select {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 5px;
+            background-color: #f4f4f4;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABES College - Events</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="chatbot.html">Chatbot</a></li>
+                <li><a href="resources.html">Academic Resources</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Events Section -->
+    <div class="events-section">
+        <h2>Upcoming Events</h2>
+
+        <!-- Event Filter -->
+        <div class="event-filter">
+            <label for="event-category">Filter by Category: </label>
+            <select id="event-category">
+                <option value="all">All Events</option>
+                <option value="academic">Academic Events</option>
+                <option value="cultural">Cultural Events</option>
+                <option value="sports">Sports Events</option>
+            </select>
+        </div>
+
+        <!-- Event Cards -->
+        <div class="event-list">
+            <!-- Event 1 -->
+            <div class="event-card">
+                <img src="https://th.bing.com/th/id/OIP.setcQlaeizy_0bUHqR0ovAHaE8?rs=1&pid=ImgDetMain" alt="Event 1">
+                <h3>Annual Tech Symposium</h3>
+                <p>Join us for the Annual Tech Symposium, featuring speakers from top tech companies.</p>
+                <a href="https://abes.ac.in/life@abes_new.html" target="_blank">View Details</a>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="event-card">
+                <img src="https://th.bing.com/th/id/OIP.-hBgIBcopr5Y361-vNBLOAHaEK?rs=1&pid=ImgDetMain" alt="Event 2">
+                <h3>Cultural Festival</h3>
+                <p>Experience the rich cultural heritage at ABES College with performances from students.</p>
+                <a href="https://abes.ac.in/life@abes_new.html" target="_blank">View Details</a>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="event-card">
+                <img src="https://abes.ac.in/assets/Life@ABESEC/Our%20Facilities/sports.png" alt="Event 3">
+                <h3>Inter-College Sports Meet</h3>
+                <p>Participate in or watch exciting inter-college sports events across various disciplines.</p>
+                <a href="https://abes.ac.in/life@abes_new.html" target="_blank">View Details</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
